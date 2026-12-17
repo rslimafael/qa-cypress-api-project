@@ -1,0 +1,10 @@
+{
+  "valido": {
+    "user": "meu-email@teste.com",
+    "password": "121212"
+  },
+  "emailInvalido": {
+    "user": "23762732736",
+    "password": "121212"
+  }
+}
